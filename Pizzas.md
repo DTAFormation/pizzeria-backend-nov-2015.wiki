@@ -1,7 +1,7 @@
 6 méthodes disponibles : 
 
 * Récupération de la liste : /pizza en GET
-* Mise-à-jour d'une pizza : /pizza/{id} en PUT
+* Mise-à-jour d'une pizza : /pizza en PUT avec la pizza en paramètre
 * Suppression d'une pizza : /pizza/{id} en DELETE
 * Ajout d'une pizza : /pizza en POST avec les paramètres nécessaires à la création d'une pizza (voir l'entité correspondante)
 * recherche d'une pizza suivant son id : /pizza/{id} en GET
